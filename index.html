@@ -4,24 +4,73 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Landing Page</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <div class="header">
-        <nav>
-            <ul>
-                <li><a href="#hero">Header Logo</a></li>
-                <li><a href="#section1">header link one</a></li>
-                <li><a href="#section2">header link two</a></li>
-                <li><a href="#section3">header link three</a></li>
-            </ul>
-        </nav>
+    <div class="header dk-bgr">
+        <div class="container nav">
+            <p><a id="logo" href="#">Header Logo</a></p>
+            <nav>
+                <ul>
+                    <li><a href="#section1">header link one</a></li>
+                    <li><a href="#section2">header link two</a></li>
+                    <li><a href="#section3">header link three</a></li>
+                </ul>
+            </nav>
+        </div>
     </div>
     <main>
-        <div class="hero"></div>
-        <div class="section1"></div>
-        <div class="section2"></div>
-        <div class="section3"></div>
+        <div class="hero dk-bgr">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>This website is awesome</h1>
+                    <p>This website has some subtext that goes here under the main title. It's a smaller font and the color is lower contrast.</p>
+                    <a href="#" class="sign-up-btn">Sign up</a>
+                </div>
+                <div class="hero-image">
+                    <p>This is a placeholder for an image</p>
+                </div>
+            </div>
+        </div>
+        <div class="random-info-section">
+            <h2>Some random information.</h2>
+            <div class="illustrations">
+                <div class="illus-item">
+                    <div class="illus-item-img"></div>
+                    <p>this is some subtext under an illustration or image</p>
+                </div>
+                <div class="illus-item">
+                    <div class="illus-item-img"></div>
+                    <p>this is some subtext under an illustration or image</p>
+                </div>
+                <div class="illus-item">
+                    <div class="illus-item-img"></div>
+                    <p>this is some subtext under an illustration or image</p>
+                </div>
+                <div class="illus-item">
+                    <div class="illus-item-img"></div>
+                    <p>this is some subtext under an illustration or image</p>
+                </div>
+            </div>
+        </div>
+        <div class="quote">
+            <div class="container">
+                <p>This is an inspiring quote, or a testimonial from a customer. Maybe it's just filling up space, or maybe people will actually read it. Who knows? All I know is that it looks nice.</p>
+                <p>-Thor, God of Thunder</p>
+            </div>
+        </div>
+        <div class="cta-section">
+            <div class="cta container">
+                <div class="cta-text">
+                    <h2>Call to action! It's time!</h2>
+                    <p>Sign up for our product by clickin that button right over there!</p>
+                </div>
+                <a href="#" class="sign-up-btn">Sign up</a>
+            </div>
+        </div>
     </main>
-    <footer></footer>
+    <footer class="dk-bgr"><p class="container">
+        Copyright © The Coding Project 2021</p>
+    </footer>
 </body>
 </html>
